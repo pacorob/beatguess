@@ -65,11 +65,11 @@
         "error": "Page returned a different chart period"
       }
     ],
-    "discoveredWeeks": 1691,
+    "discoveredWeeks": 1692,
     "discoveryComplete": true,
-    "chartCount": 582,
+    "chartCount": 583,
     "coverageStart": "1994-07-03",
-    "coverageEnd": "2026-11-20",
+    "coverageEnd": "2026-11-27",
     "positionConflicts": 2
   },
   {
