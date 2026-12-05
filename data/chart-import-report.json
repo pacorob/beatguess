@@ -6,7 +6,7 @@
     "errors": [
       {
         "url": "https://www.top40.nl/top40/2026/week-49",
-        "error": "HTTP Error 404: Not Found"
+        "error": "Dutch chart did not contain exactly 40 ordered title/artist pairs"
       },
       {
         "url": "https://www.top40.nl/top40/1970/week-2",
@@ -33,15 +33,23 @@
         "error": "Chart rows missing or failed validation; no data imported"
       },
       {
-        "url": "https://www.officialcharts.com/charts/singles-chart/20261204/7501/",
-        "error": "HTTP Error 403: Forbidden"
+        "url": "https://www.officialcharts.com/charts/singles-chart/19700102/7501/",
+        "error": "Page returned a different chart period"
+      },
+      {
+        "url": "https://www.officialcharts.com/charts/singles-chart/20100101/7501/",
+        "error": "Page returned a different chart period"
+      },
+      {
+        "url": "https://www.officialcharts.com/charts/singles-chart/19600108/7501/",
+        "error": "Chart rows missing or failed validation; no data imported"
       }
     ],
     "discoveredWeeks": 3493,
     "discoveryComplete": true,
-    "chartCount": 9,
+    "chartCount": 10,
     "coverageStart": "1979-12-30",
-    "coverageEnd": "2026-11-27"
+    "coverageEnd": "2026-12-04"
   },
   {
     "name": "Official Dance Singles Chart",
@@ -78,7 +86,7 @@
         "error": "Cannot establish actual chart date from page"
       },
       {
-        "url": "https://musicchartsarchive.com/singles-chart/2026-11-28",
+        "url": "https://musicchartsarchive.com/singles-chart/2026-12-05",
         "error": "Cannot establish actual chart date from page"
       },
       {
@@ -86,7 +94,7 @@
         "error": "Cannot establish actual chart date from page"
       }
     ],
-    "discoveredWeeks": 2623,
+    "discoveredWeeks": 2624,
     "discoveryComplete": true,
     "chartCount": 0,
     "coverageStart": null,
