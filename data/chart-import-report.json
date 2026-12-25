@@ -39,13 +39,17 @@
       {
         "url": "https://www.officialcharts.com/charts/singles-chart/20100101/7501/",
         "error": "Page returned a different chart period"
+      },
+      {
+        "url": "https://www.officialcharts.com/charts/singles-chart/19600108/7501/",
+        "error": "Chart rows missing or failed validation; no data imported"
       }
     ],
-    "discoveredWeeks": 3495,
+    "discoveredWeeks": 3496,
     "discoveryComplete": true,
-    "chartCount": 11,
+    "chartCount": 12,
     "coverageStart": "1979-12-30",
-    "coverageEnd": "2026-12-18"
+    "coverageEnd": "2026-12-25"
   },
   {
     "name": "Official Dance Singles Chart",
